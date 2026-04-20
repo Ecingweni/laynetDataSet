@@ -1,0 +1,199 @@
+{
+  "South Africa": {
+    "provinces": {
+      "Gauteng": ["Johannesburg", "Pretoria"],
+      "Western Cape": ["Cape Town", "Stellenbosch"]
+    },
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Zimbabwe": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z]{2}[0-9]{6}$",
+      "example": "AB123456"
+    }
+  },
+  "Malawi": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Mozambique": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Lesotho": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Eswatini": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Nigeria": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "DRC": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Botswana": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Kenya": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Namibia": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Zambia": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+
+  "Ethiopia": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Egypt": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Somalia": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+
+  "USA": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^(?:[A-Z][0-9]{8}|[0-9]{9})$/",
+      "example": "A12345678 / 012345678"
+    }
+  },
+  "Britain": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^[0-9]{9}$/",
+      "example": "AB123456"
+    }
+  },
+  "Germany": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^[C-FGHJK][A-Z0-9]{8}D?$/",
+      "example": "AB123456"
+    }
+  },
+  "France": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^[0-9]{2}[A-Z]{2}[0-9]{5}$/",
+      "example": "AB123456"
+    }
+  },
+  "Italy": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+
+  "China": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^(?:[A-Z][0-9]{8}|[A-Z]{2}[0-9]{7})$/",
+      "example": "G12345678 / AB1234567"
+    }
+  },
+  "Japan": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^[A-Z]{2}[0-9]{7}$/",
+      "example": "AB123456"
+    }
+  },
+  "South Korean": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+
+  "Australia": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^(?:[NEDFACUX][0-9]{7}|P[ABCDPEFUWXZ][0-9]{7}|[A-Z]{2}[0-9]{7})$/",
+      "example": "N1234567 / PA1234567 / AB1234567"
+    }
+  },
+
+  "India": {
+    "provinces": {},
+    "passport": {
+      "regex": "/^[A-Z][0-9]{7}$/",
+      "example": "AB123456"
+    }
+  },
+  "Pakistan": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  },
+  "Bangladesh": {
+    "provinces": {},
+    "passport": {
+      "regex": "^[A-Z0-9]{6,9}$",
+      "example": "AB123456"
+    }
+  }
+}
